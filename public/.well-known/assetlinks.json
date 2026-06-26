@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lend.mobile",
+      "sha256_cert_fingerprints": [
+        "E7:71:EC:5C:5A:01:A7:E6:DC:32:5A:8B:43:57:BF:98:D2:F1:3C:C6:1C:99:27:40:95:B1:66:10:77:0E:F6:58",
+        "AA:6A:82:7E:89:96:96:40:52:B1:8A:25:A6:E9:34:ED:FF:AB:07:A3:CB:6A:72:F9:ED:45:65:D5:DE:A1:00:02",
+        "B9:D6:D0:3B:3F:15:02:BF:C5:B3:80:4E:D1:3B:8E:B4:C5:EE:5A:AF:85:70:96:3B:5E:70:EE:1A:80:67:04:D4"
+      ]
+    }
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": [
+          "GDXF332XQA.com.lend.mobile"
+        ],
+        "components": [
+          {
+            "/": "/payment/return",
+            "comment": "PayMongo payment return"
+          },
+          {
+            "/": "/l/*",
+            "comment": "Listing share links"
+          }
+        ]
+      }
+    ]
+  }
+}
