@@ -1,38 +1,5 @@
-# lend-web
+# AI Rental Marketplace Admin Console
 
-Next.js and shadcn/ui web project for Lend.
+A Next.js admin dashboard for operating a peer-to-peer rental marketplace. It includes Firebase-protected admin access, user management, listing moderation, AI-flagged listing review queues, booking oversight, cancellation and damage review workflows, reports, pricing policy tools, and Remote Config management.
 
-## Routes
-
-- `/` shows the temporary landing page.
-- `admin.getlend.dev` shows the Firebase-protected admin console.
-- `/admin` and `/admin/*` intentionally return 404. The admin route tree stays internal and is reached through the admin subdomain rewrite in `middleware.ts`.
-- Override the admin host with `NEXT_PUBLIC_ADMIN_HOST`.
-
-## Admin Auth
-
-The admin console uses Firebase Auth email/password sign-in. The signed-in Firebase user must have a custom claim:
-
-```json
-{
-  "admin": true,
-  "adminType": "superadmin"
-}
-```
-
-Copy `.env.example` to `.env.local` and fill in the Firebase public web config before running locally. Admin user management also expects these function URLs:
-
-```bash
-NEXT_PUBLIC_ADMIN_CREATE_ADMIN_FUNCTION_URL=
-NEXT_PUBLIC_ADMIN_UPDATE_ADMIN_FUNCTION_URL=
-NEXT_PUBLIC_ADMIN_DELETE_ADMIN_FUNCTION_URL=
-```
-
-## Commands
-
-```bash
-npm install
-npm run dev
-npm run lint
-npm run build
-```
+This project was built heavily with OpenAI Codex assistance for dashboard scaffolding, feature implementation, UI iteration, and Firebase workflow integration.
